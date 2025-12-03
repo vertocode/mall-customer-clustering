@@ -1,6 +1,6 @@
 # Trabalho de Validacao de Clusters - Segmentacao de Clientes
 
-**Disciplina**: Aprendizado de Maquina - Clusterizacao
+**Disciplina**: Validação de modelos de clusterização [25E4_3]
 **Aluno**: Everton Vanoni Fernandes
 **Instituicao**: INFNET
 
